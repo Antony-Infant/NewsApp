@@ -2,18 +2,18 @@ import 'package:newsapp_mvp1/news.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-void main() {
-  runApp(Mynews());
-}
-
-class Mynews extends StatelessWidget {
-  const Mynews({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: News());
-  }
-}
+// void main() {
+//   runApp(Mynews());
+// }
+//
+// class Mynews extends StatelessWidget {
+//   const Mynews({super.key});
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return MaterialApp(debugShowCheckedModeBanner: false, home: News());
+//   }
+// }
 
 class News extends StatefulWidget {
   const News({super.key});
